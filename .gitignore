@@ -1,0 +1,16 @@
+#Operating Files
+.DS_Store
+
+
+#Editor Directories and Files
+.vscode/
+
+
+#Dependencies and Build Outputs
+node_modules/
+dist/
+build/
+
+
+#Logs and Environment Files
+.env
